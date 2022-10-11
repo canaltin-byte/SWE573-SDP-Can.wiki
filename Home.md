@@ -1,1 +1,1 @@
-Welcome to the SWE573-SDP-Can wiki!
+This is the home page of project SWE573-SDP-Can
