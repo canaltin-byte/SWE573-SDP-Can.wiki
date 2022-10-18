@@ -3,3 +3,6 @@
 3- How many page is required for this app to run smoothly at minimum stage.
 4- It should be examined that there is any permission required to save data from other applications ?
 5- User habits should be examined to make app more user friendly.
+
+Scenerio: 
+Proffessor Yusuf likes an article about developments in NLP and he wants to share some parts of this article in LinkedIn. He selects parts that he wants to share and puts them together inside the app. After editting the final text, he share it to LinkedIn with one button.
