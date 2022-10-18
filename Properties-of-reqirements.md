@@ -5,4 +5,4 @@
 5- User habits should be examined to make app more user friendly.
 
 Scenerio: 
-Proffessor Yusuf likes an article about developments in NLP and he wants to share some parts of this article in LinkedIn. He selects parts that he wants to share and puts them together inside the app. After editting the final text, he share it to LinkedIn with one button.
+Proffessor Yusuf likes an article about developments in NLP and he wants to share some parts of this article in LinkedIn. He selects parts that he wants to share and puts them together inside the app. After editting the final text, he shares it in LinkedIn with one button.
