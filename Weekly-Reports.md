@@ -15,3 +15,5 @@ Finding properties of the requirements | 3h | Research
 <!--EndFragment-->
 </body>
 </html>
+
+## Week 3
