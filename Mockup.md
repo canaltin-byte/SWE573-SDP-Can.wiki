@@ -1,5 +1,20 @@
-The website which I get benefit from is "https://app.moqups.com/0cJMYkuHrAkrF29wNbaAvN27lujHxr1o/edit/page/ae8fe8eb0"
-## Screen Shots of Mockup
+The website which I get benefit from is "https://app.moqups.com".
+
+## Website Mockup
+This mockup includes three different pages of SavSha. SavSha is name of the program which is created by using save and share verbs.
+### Home Page
+User opens website with this page. Home page includes other people's sharings and filter option for these sharings.
+![image](https://user-images.githubusercontent.com/60130204/199875140-5ca9ec4d-d37b-4665-9ffc-b632f1edba81.png)
+
+### My Profile
+This page includes user's savings under some folders.
+![image](https://user-images.githubusercontent.com/60130204/199875169-8a0d10d5-f1b7-4427-b8d5-9faac168b02b.png)
+
+### New Content
+This is the page to create a new saving. Also, you can change your old savings here.
+![image](https://user-images.githubusercontent.com/60130204/199875184-1b0dc002-4f03-4d0b-9c0a-d537d1bd9a6a.png)
+
+## Previous Mockup
 ### Register
 ![image](https://user-images.githubusercontent.com/60130204/197759279-a8fbf12f-446e-4d69-9874-fea2a3f71bf4.png)
 ### Side Bar
