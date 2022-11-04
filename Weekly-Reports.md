@@ -63,7 +63,7 @@ td
 Task | Duration | Type of Work
 -- | -- | --
 Learning   what need to be done | 3h | Research
-Finding   my short comings | 1h | Research
+Finding   my shortcomings | 1h | Research
 Learning   about django | 2h | Research
 
 
