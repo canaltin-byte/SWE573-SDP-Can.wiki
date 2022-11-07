@@ -57,6 +57,12 @@ Murat is a student at Bogazici University who is interested in going concerts an
 
 * Administrators can enter website with specified id and passwords.
 
+## Profile
+
+* Users can add their names, pictures and summary about who they are.
+
+* Users can share their contact informations.
+
 ## Saving
 
 * Users can create their savings.
@@ -71,7 +77,7 @@ Murat is a student at Bogazici University who is interested in going concerts an
 
 * Users can make their saving private whenever they desire.
 
-## Posting
+## Sharing
 
 * Users can create their sharings.
 
@@ -91,10 +97,13 @@ Murat is a student at Bogazici University who is interested in going concerts an
 
 * All users can see interection of a sharing.
 
-## Logging
-## Spaces
 ## Search & Browser
-## Action
-### Terminology
+
+* Users can search other's sharings via filtering thoroughout search method.
+
+* Users can browse thorough home page by filtering sharings.
+
+# Terminology
 saving = When a user upload anything on their pages, its name is this.
 sharing = When a user upload anything on their spaces, its name is this.
+home page = This page includes other users' sharings.
