@@ -1,9 +1,30 @@
-### Elicitation Questions
-1- Personal data of the users should be hold in app's database in a secure way.
-2- Other apps which are similar to this app should be examined to create a unique app.
-3- How many page is required for this app to run smoothly at minimum stage.
-4- It should be examined that there is any permission required to save data from other applications ?
-5- User habits should be examined to make app more user friendly.
-# Draft Requirements
-## User Scenerio: 
-Proffessor Yusuf likes an article about developments in NLP and he wants to share some parts of this article with his students. He selects parts that he wants to share and puts them together inside the app. After editting the final text, he shares it in this appi LinkenIn and Twitter.
+# Elicitation Questions
+
+1 - What is required to sign up to website ?
+2 - What is the logo of the application ?
+3 - What is the main theme color for website ?
+4 - How many people will use website ?
+5 - Will there any limitation on savings ?
+6 - Can users delete their savings ?
+7 - Can users hide their sharings ?
+8 - Can users interect with other users throughout the sharings ?
+9 - Are categories and labels changeable by users ?
+10 - Which devices will run this applications ?
+11 - What information a saving should have ?
+12 - Should it save any saving automatically from another application ?
+13 - How friendship between users are met ?
+14 - Will there any filter to see sharings ?
+15 - What should filters be to make user find what they search find ?
+16 - Who are the stackholders for this project ?
+
+# User Scenerio: 
+
+Yusuf is an professor at Bogazici University who is interested in natural language proccessing. Also, He contributes models to develop a Turkish natural language processing library. He struggles with reaching his students and other developers who are passionete about developing a Turkish NLP library. He thinks sharing his readings and developments would increase his chance to find more people. He tries LinkedIn and Instagram falls short in terms of reaching people. Also, storaging his studies in different platforms becomes hard for him so he wants to use a platform which can hold all information from different applications.
+
+Murat is a student at Bogazici University who is interested in going concerts and playing guitar in his group. He shares his videos and pictures from different concerts and his performances in different applications. When a friend of his asks about his performance, it becomes hard to distinguish his performances from other videos and images. Also, he cannot remember video and platfrom relations. Therefore, he wants to group his videos and images which are in different applications inside one platform.
+
+# Requirements
+
+### Terminology
+saving = When a user upload anything on their pages, its name is this.
+sharing = When a user upload anything on their spaces, its name is this.
