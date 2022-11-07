@@ -1,12 +1,19 @@
 # Elicitation Questions
 
 1 - What is required to sign up to website ?
+
 2 - What is the logo of the application ?
+
 3 - What is the main theme color for website ?
+
 4 - How many people will use website ?
+
 5 - Will there any limitation on savings ?
+
 6 - Can users delete their savings ?
+
 7 - Can users hide their sharings ?
+
 8 - Can users interect with other users throughout the sharings ?
 9 - Are categories and labels changeable by users ?
 10 - Which devices will run this applications ?
