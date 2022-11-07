@@ -48,32 +48,47 @@ Murat is a student at Bogazici University who is interested in going concerts an
 ## Login
 
 > Users should be able to login with a nickname or an email address with a password.
+
 > Users can change password by sending an authentication number to email address in case of forgetting password.
+
 > Users shall be able to logout from the application anytime.
+
 > Users can enter application with saved password.
+
 > Administrators can enter website with specified id and passwords.
 
 ## Saving
 
 > Users can create their savings.
+
 > Users can make comments and put labels into their savings.
+
 > Users can put their savings into any category.
+
 > Users can take note the origin of saving.
+
 > Users can make their saving public while adding them to their pages.
+
 > Users can make their saving private whenever they desire.
 
 ## Posting
 
 > Users can create their sharings.
+
 > Users can make comments and put labels into their sharings.
+
 > Users can share the origin of saving.
 
 ## Feedback
 
 > Users can like other users sharings.
+
 > Users can make commments to other users' sharings.
+
 > Users can make other users'sharings their saving.
+
 > Users can see other users' sharings more detailed with extend button.
+
 > All users can see interection of a sharing.
 
 ## Logging
