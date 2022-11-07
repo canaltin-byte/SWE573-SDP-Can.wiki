@@ -15,20 +15,33 @@
 7 - Can users hide their sharings ?
 
 8 - Can users interect with other users throughout the sharings ?
+
 9 - Are categories and labels changeable by users ?
+
 10 - Which devices will run this applications ?
+
 11 - What information a saving should have ?
+
 12 - Should it save any saving automatically from another application ?
+
 13 - How friendship between users are met ?
+
 14 - Will there any filter to see sharings ?
+
 15 - What should filters be to make user find what they search find ?
+
 16 - Who are the stackholders for this project ?
+
 
 # User Scenerio: 
 
+
 Yusuf is an professor at Bogazici University who is interested in natural language proccessing. Also, He contributes models to develop a Turkish natural language processing library. He struggles with reaching his students and other developers who are passionete about developing a Turkish NLP library. He thinks sharing his readings and developments would increase his chance to find more people. He tries LinkedIn and Instagram falls short in terms of reaching people. Also, storaging his studies in different platforms becomes hard for him so he wants to use a platform which can hold all information from different applications.
 
+
+
 Murat is a student at Bogazici University who is interested in going concerts and playing guitar in his group. He shares his videos and pictures from different concerts and his performances in different applications. When a friend of his asks about his performance, it becomes hard to distinguish his performances from other videos and images. Also, he cannot remember video and platfrom relations. Therefore, he wants to group his videos and images which are in different applications inside one platform.
+
 
 # Requirements
 
