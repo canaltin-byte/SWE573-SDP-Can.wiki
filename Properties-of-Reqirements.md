@@ -44,7 +44,16 @@ Murat is a student at Bogazici University who is interested in going concerts an
 
 
 # Requirements
-
+## Login
+> Users should be able to login with a nickname or an email address with a password.
+* Users can change password by sending an authentication number to email address in case of forgetting password.
+1. Users shall be able to logout from the application anytime.
+## Posting
+## Logging
+## Spaces
+## Authentication
+## Search & Browser
+## Action
 ### Terminology
 saving = When a user upload anything on their pages, its name is this.
 sharing = When a user upload anything on their spaces, its name is this.
