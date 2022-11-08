@@ -62,7 +62,7 @@ Task | Duration | Type of Work
 -- | -- | --
 Updating Wiki   Page | 4h | Documentation
 Learning about   django | 2h | Learning
-Working on   project | 8h | Action
+Working on   project | 6h | Action
 
 
 
