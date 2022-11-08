@@ -47,61 +47,61 @@ Murat is a student at Bogazici University who is interested in going concerts an
 
 ## Login
 
-* Users should be able to login with a nickname or an email address with a password.
+1. Users should be able to login with a nickname or an email address with a password.
 
-* Users can change password by sending an authentication number to email address in case of forgetting password.
+2. Users can change password by sending an authentication number to email address in case of forgetting password.
 
-* Users shall be able to logout from the application anytime.
+3. Users shall be able to logout from the application anytime.
 
-* Users can enter application with saved password.
+4. Users can enter application with saved password.
 
-* Administrators can enter website with specified id and passwords.
+5. Administrators can enter website with specified id and passwords.
 
 ## Profile
 
-* Users can add their names, pictures and summary about who they are.
+1. Users can add their names, pictures and summary about who they are.
 
-* Users can share their contact informations.
+2. Users can share their contact informations.
 
 ## Saving
 
-* Users can create their savings.
+1. Users can create their savings.
 
-* Users can make comments and put labels into their savings.
+2. Users can make comments and put labels into their savings.
 
-* Users can put their savings into any category.
+3. Users can put their savings into any category.
 
-* Users can take note the origin of saving.
+4. Users can take note the origin of saving.
 
-* Users can make their saving public while adding them to their pages.
+5. Users can make their saving public while adding them to their pages.
 
-* Users can make their saving private whenever they desire.
+6. Users can make their saving private whenever they desire.
 
 ## Sharing
 
-* Users can create their sharings.
+1. Users can create their sharings.
 
-* Users can make comments and put labels into their sharings.
+2. Users can make comments and put labels into their sharings.
 
-* Users can share the origin of saving.
+3. Users can share the origin of saving.
 
 ## Feedback
 
-* Users can like other users sharings.
+1. Users can like other users sharings.
 
-* Users can make commments to other users' sharings.
+2. Users can make commments to other users' sharings.
 
-* Users can make other users'sharings their saving.
+3. Users can make other users'sharings their saving.
 
-* Users can see other users' sharings more detailed with extend button.
+4. Users can see other users' sharings more detailed with extend button.
 
-* All users can see interection of a sharing.
+5. All users can see interection of a sharing.
 
 ## Search & Browser
 
-* Users can search other's sharings via filtering thoroughout search method.
+1. Users can search other's sharings via filtering thoroughout search method.
 
-* Users can browse thorough home page by filtering sharings.
+2. Users can browse thorough home page by filtering sharings.
 
 # Terminology
 saving = When a user upload anything on their pages, its name is this.
