@@ -105,5 +105,7 @@ Murat is a student at Bogazici University who is interested in going concerts an
 
 # Terminology
 saving = When a user upload anything on their pages, its name is this.
+
 sharing = When a user upload anything on their spaces, its name is this.
+
 home page = This page includes other users' sharings.
