@@ -47,7 +47,7 @@ Murat is a student at Bogazici University who is interested in going concerts an
 
 ## Login
 
-1. Users should be able to login with a nickname or an email address with a password.
+1. Users should be able to login with a nickname and a password.
 
 2. Users can change password by sending an authentication number to email address in case of forgetting password.
 
@@ -63,45 +63,41 @@ Murat is a student at Bogazici University who is interested in going concerts an
 
 2. Users can share their contact informations.
 
-## Saving
+## Content Creation
 
-1. Users can create their savings.
+1. Users can create their contents.
 
-2. Users can make comments and put labels into their savings.
+2. Users can make comments and put labels into their contents.
 
-3. Users can put their savings into any category.
+3. Users can take note the origin of content.
 
-4. Users can take note the origin of saving.
+4. Users can make their contents into space while creating them.
 
-5. Users can make their saving public while adding them to their pages.
+5. Users can make their contents private whenever they desire.
 
-6. Users can make their saving private whenever they desire.
+## Space
 
-## Sharing
+1. Users can create their contents in their space.
 
-1. Users can create their sharings.
+2. Users can make comments and put labels into their contents.
 
-2. Users can make comments and put labels into their sharings.
-
-3. Users can share the origin of saving.
+3. Users can share the origin of content.
 
 ## Feedback
 
-1. Users can like other users sharings.
+1. Users can like other users contents.
 
-2. Users can make commments to other users' sharings.
+2. Users can make commments to other users' contents.
 
-3. Users can make other users'sharings their saving.
+4. Users can see other users' contents more detailed with extend button.
 
-4. Users can see other users' sharings more detailed with extend button.
-
-5. All users can see interection of a sharing.
+5. All users can see interection of a contents.
 
 ## Search & Browser
 
-1. Users can search other's sharings via filtering thoroughout search method.
+1. Users can search other's contents via filtering thoroughout search method.
 
-2. Users can browse thorough home page by filtering sharings.
+2. Users can browse thorough home page by filtering contents.
 
 # Terminology
 saving = When a user upload anything on their pages, its name is this.
