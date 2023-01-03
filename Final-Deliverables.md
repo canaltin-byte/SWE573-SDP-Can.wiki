@@ -62,7 +62,9 @@ td
 File | Link
 -- | --
 Project Report | https://drive.google.com/file/d/153HQSa7ihi8832siLxeWJHL8BDQKX006/view?usp=sharing
+Project Report Inside Repo | https://github.com/canaltin-byte/SWE573-SDP-Can/blob/main/Swe573%202022%20Fall-%20FinalProjectReport-Can%20Alt%C4%B1n.pdf
 Website Introduction Video | https://www.youtube.com/watch?v=I4YMtlFgCUk
+
 
 
 
