@@ -13,7 +13,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/canal/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/canal/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -53,7 +53,6 @@ td
 	text-decoration:underline;
 	text-underline-style:single;}
 -->
-</style>
 </head>
 
 <body link="#0563C1" vlink="#954F72">
